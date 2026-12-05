@@ -130,7 +130,7 @@ for label, score in zip(labels, probs):
 
 ---
 
-## Roadmap (Phase 2 / Semester VIII)
+## Roadmap (Phase 2)
 
 - [ ] **Balanced Indian Hinglish Benchmark:** Curate 100+ verified Indian fact-checks (50% True / 50% False) from Alt News, BOOM Live, and PIB Fact Check using our leakage-free schema.
 - [ ] **Offline Neural Transliteration:** Migrate Stage 1 from `google-transliteration-api` to a locally hosted, Dockerized **AI4Bharat IndicXlit** model to eliminate API rate limits and latency.
@@ -139,10 +139,4 @@ for label, score in zip(labels, probs):
 
 ---
 
-## Team & Attribution
 
-Developed as a B.Tech. (Information Technology & Mathematical Innovations) Capstone Project at the **Cluster Innovation Centre (CIC), University of Delhi** under the supervision of **Dr. Anjani Kumar**.
-
-* **Vineet Sharma** — Cross-Lingual NLI Backbone Training (`xlm-roberta-base`), 5,010-Row Monolingual & Cross-Lingual Benchmarking, and Lexical Substitution Bias Analysis.
-* **Harsh Parashar** — Hinglish Script-Normalization Ablation (ITRANS vs. Neural Bridge) and Multimodal Cross-Attention Architecture Design.
-* **Jatin Sheoran** — Fact-Checker Outreach, 52-Source Literature Audit, Corpus Quality Auditing (IFND & PolitiFact/DW), and Benchmark Schema Design.
